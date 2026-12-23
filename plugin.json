@@ -1,0 +1,7 @@
+{
+  "name": "arcade-neon-theme",
+  "displayName": "Arcade Neon (Tema + Mascote)",
+  "description": "Tema escuro Arcade Neon para Antigravity com mascote pixel-art reativo: frases filosoficas na tela inicial, 'matutando...' ao digitar, 'pensando...' enquanto a IA responde e dancinha feliz apos 20s ocioso no chat.",
+  "version": "1.3.0",
+  "logo": "assets/logo.svg"
+}

@@ -1,0 +1,57 @@
+{
+  "id": "arcade-neon",
+  "label": "Arcade Neon",
+  "mode": "dark",
+  "seeds": {
+    "background": "#111322",
+    "foreground": "#EEF1FF",
+    "primary": "#6D4AFF",
+    "primaryForeground": "#FFFFFF",
+    "codeForeground": "#00F5D4",
+    "sidebar": "#0C0E1B",
+    "card": "#181B30",
+    "homeGlow": "#6D4AFF3D",
+    "border": "#7C5CFF29",
+    "cardBorder": "#7C5CFF42",
+    "link": "#00E5FF",
+    "success": "#00F5A0",
+    "warning": "#FFD166",
+    "error": "#FF5C8A",
+    "sidebarStrong": "#080913",
+    "cardStrong": "#1E223D",
+    "borderStrong": "#7C5CFF59",
+    "cardBorderStrong": "#00F5D459"
+  },
+  "syntax": {
+    "comment": "#7D86B8",
+    "punctuation": "#B6C0F0",
+    "property": "#00E5FF",
+    "deleted": "#FF5C8A",
+    "inserted": "#00F5A0",
+    "tag": "#FF6B9D",
+    "constant": "#FF70A6",
+    "number": "#FF9F1C",
+    "string": "#FFE66D",
+    "attrName": "#00F5A0",
+    "builtin": "#00F5D4",
+    "operator": "#00E5FF",
+    "variable": "#EEF1FF",
+    "attrValue": "#FFE66D",
+    "keyword": "#FF6B9D",
+    "function": "#00F5D4",
+    "className": "#B298FF",
+    "regex": "#FFD166"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/home-arcade.svg",
+      "rendering": "pixelated",
+      "opacity": 1
+    },
+    "chatColumn": {
+      "src": "assets/chat-arcade.svg",
+      "rendering": "pixelated",
+      "opacity": 1
+    }
+  }
+}

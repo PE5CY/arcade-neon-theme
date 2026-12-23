@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" shape-rendering="crispEdges">
+  <rect x="14" y="14" width="100" height="100" rx="18" fill="#111322" stroke="#6D4AFF" stroke-width="4"/>
+  <!-- Sparkles -->
+  <rect x="24" y="24" width="6" height="6" fill="#00F5D4"/>
+  <rect x="98" y="28" width="6" height="6" fill="#FF6B9D"/>
+  <!-- Antenna -->
+  <rect x="58" y="18" width="12" height="10" fill="#00F5D4"/>
+  <rect x="61" y="28" width="6" height="10" fill="#A88BFF"/>
+  <!-- Head / Body -->
+  <rect x="36" y="38" width="56" height="8" fill="#7C5CFF"/>
+  <rect x="28" y="46" width="72" height="38" fill="#6D4AFF"/>
+  <rect x="36" y="84" width="56" height="8" fill="#4E31CC"/>
+  <!-- Arms -->
+  <rect x="18" y="56" width="10" height="16" fill="#4E31CC"/>
+  <rect x="100" y="52" width="10" height="16" fill="#4E31CC"/>
+  <!-- Eyes -->
+  <rect x="44" y="56" width="10" height="14" fill="#111322"/>
+  <rect x="74" y="56" width="10" height="14" fill="#111322"/>
+  <rect x="44" y="56" width="5" height="5" fill="#00F5D4"/>
+  <rect x="74" y="56" width="5" height="5" fill="#00F5D4"/>
+  <!-- Blush -->
+  <rect x="35" y="70" width="7" height="4" fill="#FF6B9D"/>
+  <rect x="86" y="70" width="7" height="4" fill="#FF6B9D"/>
+  <!-- Legs -->
+  <rect x="38" y="92" width="8" height="14" fill="#4E31CC"/>
+  <rect x="52" y="92" width="8" height="14" fill="#3920A0"/>
+  <rect x="68" y="92" width="8" height="14" fill="#3920A0"/>
+  <rect x="82" y="92" width="8" height="14" fill="#4E31CC"/>
+</svg>

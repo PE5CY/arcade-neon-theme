@@ -1,0 +1,139 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%">
+  <style>
+    @keyframes botBob {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-3px); }
+    }
+    @keyframes eyeBlink {
+      0%, 91%, 100% { transform: scaleY(1); }
+      95% { transform: scaleY(0.14); }
+    }
+    @keyframes iconPulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.45; }
+    }
+    @keyframes showLater { to { opacity: 1; } }
+    @keyframes hideLater { to { opacity: 0; } }
+    @keyframes hipSway {
+      0%, 100% { transform: rotate(0deg) translateX(0px); }
+      25% { transform: rotate(-10deg) translateX(-3px); }
+      50% { transform: rotate(0deg) translateX(0px) translateY(-2px); }
+      75% { transform: rotate(10deg) translateX(3px); }
+    }
+    @keyframes stepL {
+      0%, 50%, 100% { transform: translateY(0px); }
+      25% { transform: translateY(-3px); }
+    }
+    @keyframes stepR {
+      0%, 50%, 100% { transform: translateY(0px); }
+      75% { transform: translateY(-3px); }
+    }
+    @keyframes armUpL {
+      0%, 50%, 100% { transform: translateY(0px); }
+      25% { transform: translateY(-7px); }
+    }
+    @keyframes armUpR {
+      0%, 50%, 100% { transform: translateY(0px); }
+      75% { transform: translateY(-7px); }
+    }
+    @keyframes discoFill {
+      0%, 100% { fill: #00F5D4; }
+      33% { fill: #FF6B9D; }
+      66% { fill: #FFD166; }
+    }
+    @keyframes noteRise {
+      0% { opacity: 0; transform: translateY(6px); }
+      20% { opacity: 1; }
+      100% { opacity: 0; transform: translateY(-16px); }
+    }
+    .bot-group { animation: botBob 2.8s ease-in-out infinite; }
+    .bot-eyes { transform-origin: 58px 63px; animation: eyeBlink 3.9s infinite; }
+    .calm { animation: hideLater 0.35s ease-out 20s forwards; }
+    .happy { opacity: 0; animation: showLater 0.35s ease-out 20s forwards; }
+    .dancer { transform-origin: 58px 86px; animation: hipSway 0.8s ease-in-out 20s infinite; }
+    .leg-l { animation: stepL 0.8s ease-in-out 20s infinite; }
+    .leg-r { animation: stepR 0.8s ease-in-out 20s infinite; }
+    .arm-l { animation: armUpL 0.8s ease-in-out 20s infinite; }
+    .arm-r { animation: armUpR 0.8s ease-in-out 20s infinite; }
+    .disco { animation: iconPulse 1.6s ease-in-out infinite, discoFill 1.2s steps(1, end) 20s infinite; }
+    .note-a { opacity: 0; animation: noteRise 1.8s ease-out 20s infinite; }
+    .note-b { opacity: 0; animation: noteRise 1.8s ease-out 20.9s infinite; }
+    @media (prefers-reduced-motion: reduce) {
+      .bot-group, .bot-eyes, .dancer, .leg-l, .leg-r, .arm-l, .arm-r, .disco, .note-a, .note-b { animation: none; }
+    }
+  </style>
+
+  <svg x="100%" y="100%" overflow="visible">
+    <g transform="translate(-132, -196)" shape-rendering="crispEdges">
+      <g class="bot-group">
+        <!-- Music notes (only after 20s) -->
+        <g class="happy">
+          <g class="note-a">
+            <rect x="15" y="18" width="2" height="9" fill="#00F5D4"/>
+            <rect x="11" y="25" width="5" height="4" fill="#00F5D4"/>
+            <rect x="17" y="18" width="4" height="2" fill="#00F5D4"/>
+          </g>
+          <g class="note-b">
+            <rect x="100" y="12" width="2" height="9" fill="#FF6B9D"/>
+            <rect x="96" y="19" width="5" height="4" fill="#FF6B9D"/>
+            <rect x="108" y="12" width="2" height="9" fill="#FF6B9D"/>
+            <rect x="104" y="19" width="5" height="4" fill="#FF6B9D"/>
+            <rect x="100" y="12" width="10" height="2" fill="#FF6B9D"/>
+          </g>
+        </g>
+
+        <!-- Legs (drawn first so the swaying body overlaps them) -->
+        <g class="leg-l">
+          <rect x="38" y="86" width="6" height="11" fill="#4E31CC"/>
+          <rect x="48" y="86" width="6" height="11" fill="#371F9E"/>
+        </g>
+        <g class="leg-r">
+          <rect x="62" y="86" width="6" height="11" fill="#371F9E"/>
+          <rect x="72" y="86" width="6" height="11" fill="#4E31CC"/>
+        </g>
+
+        <g class="dancer">
+          <!-- Antenna -->
+          <rect x="53" y="35" width="10" height="6" fill="#B298FF" class="disco"/>
+          <rect x="56" y="41" width="4" height="6" fill="#B298FF"/>
+
+          <!-- Body -->
+          <rect x="38" y="47" width="40" height="5" fill="#8B6EFF"/>
+          <rect x="30" y="52" width="56" height="29" fill="#6D4AFF"/>
+          <rect x="38" y="81" width="40" height="5" fill="#4E31CC"/>
+
+          <!-- Arms -->
+          <rect class="arm-l" x="22" y="60" width="8" height="12" fill="#4E31CC"/>
+          <rect class="arm-r disco" x="86" y="58" width="8" height="12" fill="#B298FF"/>
+
+          <!-- Calm face (first 20s) -->
+          <g class="calm">
+            <g class="bot-eyes">
+              <rect x="40" y="58" width="8" height="11" fill="#111322"/>
+              <rect x="68" y="58" width="8" height="11" fill="#111322"/>
+              <rect x="41" y="59" width="4" height="4" fill="#B298FF"/>
+              <rect x="69" y="59" width="4" height="4" fill="#B298FF"/>
+            </g>
+          </g>
+
+          <!-- Happy face: ^ ^ eyes + open smile -->
+          <g class="happy">
+            <rect x="39" y="63" width="3" height="3" fill="#111322"/>
+            <rect x="42" y="60" width="4" height="3" fill="#111322"/>
+            <rect x="46" y="63" width="3" height="3" fill="#111322"/>
+            <rect x="67" y="63" width="3" height="3" fill="#111322"/>
+            <rect x="70" y="60" width="4" height="3" fill="#111322"/>
+            <rect x="74" y="63" width="3" height="3" fill="#111322"/>
+            <rect x="50" y="70" width="16" height="3" fill="#111322"/>
+            <rect x="52" y="73" width="12" height="3" fill="#111322"/>
+            <rect x="55" y="74" width="6" height="2" fill="#FF6B9D"/>
+          </g>
+
+          <!-- Cheeks -->
+          <rect x="33" y="70" width="6" height="3" fill="#FF6B9D"/>
+          <rect x="77" y="70" width="6" height="3" fill="#FF6B9D"/>
+        </g>
+      </g>
+    </g>
+  </svg>
+</svg>

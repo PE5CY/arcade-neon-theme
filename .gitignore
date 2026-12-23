@@ -1,0 +1,4 @@
+# Runtime state generated per machine
+data/mascot-mode.json
+data/state.json
+*.tmp
